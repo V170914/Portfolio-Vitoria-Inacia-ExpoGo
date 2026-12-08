@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Currículo Vitória",
+    "slug": "curriculo-vitoria",
+    "owner": "TROQUE-PELA-ORGANIZACAO",
+    "version": "1.0.0",
+    "scheme": "curriculo",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false }
+  }
+}

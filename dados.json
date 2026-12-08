@@ -1,0 +1,31 @@
+{
+  "Perfil": [
+    {
+      "nome": "Vitória Inácia Batista do Nascimento",
+      "cargo": "Desenvolvedora Java Jr",
+      "resumo": "Desenvolvedora Java Jr na Capgemini, atuando em um projeto do Bradesco, e estudante de Sistemas para Internet na UNICAP. Comunicativa, extrovertida e analítica, gosto de resolver problemas. Faço parte do ecossistema do Porto Digital e pretendo construir carreira internacional a partir de 2028.",
+      "email": "viandcode@gmail.com",
+      "telefone": "+55 81 99569-1140",
+      "linkedin": "https://www.linkedin.com/in/vitoria-inacia-0a1086250"
+    }
+  ],
+  "Academico": [
+    { "ordem": 1, "tipo": "Graduação", "titulo": "Sistemas para Internet", "instituicao": "UNICAP", "periodo": "Conclusão prevista: 2027.1", "detalhes": "Curso superior com foco em desenvolvimento de sistemas para a web e internet." },
+    { "ordem": 2, "tipo": "Residência", "titulo": "Residência Tecnológica", "instituicao": "UNICAP / Porto Digital", "periodo": "Todos os períodos", "detalhes": "Contato direto com empresas parceiras do Porto Digital (Avanade, Accenture, Capgemini e EY) e desenvolvimento de projetos solicitados por elas. Minha equipe venceu três períodos seguidos." },
+    { "ordem": 3, "tipo": "Certificação", "titulo": "Lógica de programação", "instituicao": "", "periodo": "Concluída", "detalhes": "" },
+    { "ordem": 4, "tipo": "Certificação", "titulo": "Java", "instituicao": "", "periodo": "Concluída", "detalhes": "" },
+    { "ordem": 5, "tipo": "Certificação", "titulo": "Git e GitHub", "instituicao": "", "periodo": "Concluída", "detalhes": "" },
+    { "ordem": 6, "tipo": "Certificação", "titulo": "Anthropic", "instituicao": "", "periodo": "Em andamento", "detalhes": "" },
+    { "ordem": 7, "tipo": "Certificação", "titulo": "AWS", "instituicao": "", "periodo": "Em andamento", "detalhes": "" },
+    { "ordem": 8, "tipo": "Certificação", "titulo": "Azure (duas certificações)", "instituicao": "", "periodo": "Planejada", "detalhes": "" },
+    { "ordem": 9, "tipo": "Idioma", "titulo": "Inglês e Espanhol", "instituicao": "", "periodo": "Em estudo", "detalhes": "Estudando os dois idiomas para atuar no mercado europeu." }
+  ],
+  "Profissional": [
+    { "ordem": 1, "cargo": "Desenvolvedora Java Jr", "empresa": "Capgemini", "periodo": "Atualmente", "atividades": ["Desenvolvimento em Java em um projeto do banco Bradesco.", "Trabalho em equipe em ambiente corporativo do setor financeiro.", "Contratada durante a Residência Tecnológica do Porto Digital."] }
+  ],
+  "Projeto": [
+    { "ordem": 1, "titulo": "Projetos da Residência Tecnológica", "descricao": "Projetos reais solicitados por empresas parceiras do Porto Digital (Avanade, Accenture, Capgemini e EY). Minha equipe foi vencedora em três períodos seguidos.", "tecnologias": ["Porto Digital", "Trabalho em equipe"] },
+    { "ordem": 2, "titulo": "Sistema do Bradesco na Capgemini", "descricao": "Atuação como desenvolvedora Java Jr em um projeto do banco Bradesco.", "tecnologias": ["Java", "Git"] },
+    { "ordem": 3, "titulo": "Currículo App", "descricao": "Este aplicativo: currículo e portfólio com dados vindos do Back4App e projetos favoritos salvos no aparelho.", "tecnologias": ["React Native", "Expo Router", "Back4App"] }
+  ]
+}
